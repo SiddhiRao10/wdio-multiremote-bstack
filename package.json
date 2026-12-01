@@ -1,0 +1,20 @@
+{
+  "name": "wdio-multiremote-bstack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WebdriverIO multiremote + Cucumber on BrowserStack: Firefox -> Chrome -> back to Firefox in one run",
+  "scripts": {
+    "test": "wdio run wdio.conf.js"
+  },
+  "devDependencies": {
+    "@wdio/browserstack-service": "^10.0.1",
+    "@wdio/cli": "^10.2.0",
+    "@wdio/cucumber-framework": "^10.2.0",
+    "@wdio/globals": "^10.2.0",
+    "@wdio/local-runner": "^10.2.0",
+    "@wdio/spec-reporter": "^10.2.0",
+    "chai": "^4.5.0",
+    "webdriverio": "^10.2.0"
+  }
+}
